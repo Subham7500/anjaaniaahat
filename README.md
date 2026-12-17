@@ -1,2 +1,6 @@
 # anjaaniaahat
-हर आहट के पीछे छिपा है एक अनकहा डर। — Read the best Hindi horror stories, ghost stories, terrifying paranormal experiences, haunted house stories and horror tv series episode explanations. Explore a mysterious world of डरावनी कहानियाँ, भूतिया किस्से और अनसुलझे रहस्य.
+
+Anjaani Aahat — Horror Stories in Hindi for Reading
+
+हर आहट के पीछे छिपा है एक अनकहा डर।
+Step into a mysterious world of spine-chilling Hindi horror stories, real paranormal experiences, haunted house accounts, and in-depth horror TV series episode explanations. Explore an unforgettable collection of डरावनी कहानियाँ, भूतिया किस्से, और अनसुलझे रहस्य—crafted for readers who dare to uncover the unknown.
